@@ -5,8 +5,8 @@ For each website we want to crawl, wether it's facebook, twitter or instagram, d
 ### {$Website}Pages
 
 | id | path | 
-| :------------ |:--------------| 
-| `int, primary key` | `string` |
+|:------|:---------| 
+| `int` | `string` |
 
 Lists by their url path (path only, not full url) all pages that have been crawled at least once. New row will be inserted for a page that has been crawled for the first time.
 
